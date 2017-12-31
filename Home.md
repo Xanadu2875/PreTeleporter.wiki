@@ -1,4 +1,4 @@
-# ![PreTeleporter](https://github.com/wiki/Xanadu2875/PreTeleporter/images/logo.png)
+# ![PreTeleporter](https://github.com/Xanadu2875/PreTeleporter/wiki/images/logo.png)
 PMMPプラグインです(PHP)
 
 ## Description
