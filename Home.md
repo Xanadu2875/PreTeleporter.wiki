@@ -35,7 +35,6 @@ PreTeleporter::getInstance()->addCo($name, $x, $y, $z, $level);
 
 ```php
 PreTeleporter::addCo(string $name, int $x, int $y, int $z, pocketmine\level\Level $level): bool
-
 PreTeleporter::sendTPTUI(Player $player):bool
 ```
 
